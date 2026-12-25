@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-05 18:21:23",
+  "sources": {
+    "DIV2K": "https://data.vision.ee.ethz.ch/cvl/DIV2K/",
+    "benchmark": "https://github.com/jbhuang0604/SelfExSR"
+  },
+  "counts": {
+    "DIV2K/train_HR": 800,
+    "DIV2K/valid_HR": 100,
+    "benchmark/Set5/HR": 5,
+    "benchmark/Set14/HR": 14,
+    "benchmark/BSD100/HR": 100,
+    "benchmark/Urban100/HR": 100
+  },
+  "expected": {
+    "DIV2K/train_HR": 800,
+    "DIV2K/valid_HR": 100,
+    "benchmark/Set5/HR": 5,
+    "benchmark/Set14/HR": 14,
+    "benchmark/BSD100/HR": 100,
+    "benchmark/Urban100/HR": 100
+  }
+}

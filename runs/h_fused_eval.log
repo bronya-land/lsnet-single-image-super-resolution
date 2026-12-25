@@ -1,0 +1,68 @@
+D:\intelligence_system\ClassDesign\tools\eval_h_fused.py:20: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(root / "runs" / "LSNet-H" / "best.pth", map_location="cpu")
+  Set5      n=  5  PSNR=27.6133  SSIM=0.8460
+  Set14     n= 14  PSNR=24.8354  SSIM=0.7287
+  BSD100    n=100  PSNR=24.2948  SSIM=0.6824
+  Urban100  n=100  PSNR=22.0727  SSIM=0.7152
+  Set5      n=  5  PSNR=27.6134  SSIM=0.8460
+  Set14     n= 14  PSNR=24.8354  SSIM=0.7287
+  BSD100    n=100  PSNR=24.2948  SSIM=0.6824
+  Urban100  n=100  PSNR=22.0727  SSIM=0.7152
+{
+  "before": {
+    "Set5": {
+      "psnr": 27.61334262177825,
+      "ssim": 0.8460312203712231,
+      "images": 5
+    },
+    "Set14": {
+      "psnr": 24.83538178251708,
+      "ssim": 0.7287009353441476,
+      "images": 14
+    },
+    "BSD100": {
+      "psnr": 24.29482663185013,
+      "ssim": 0.6824032373081181,
+      "images": 100
+    },
+    "Urban100": {
+      "psnr": 22.072686936827917,
+      "ssim": 0.7151995864035926,
+      "images": 100
+    },
+    "average": {
+      "psnr": 23.39047221430107,
+      "ssim": 0.7040742080723527,
+      "images": 219
+    }
+  },
+  "after": {
+    "Set5": {
+      "psnr": 27.61337730474785,
+      "ssim": 0.8460313160472903,
+      "images": 5
+    },
+    "Set14": {
+      "psnr": 24.83538522930712,
+      "ssim": 0.7287009158062444,
+      "images": 14
+    },
+    "BSD100": {
+      "psnr": 24.29482323445231,
+      "ssim": 0.6824033012518654,
+      "images": 100
+    },
+    "Urban100": {
+      "psnr": 22.07268851553426,
+      "ssim": 0.7151997072565665,
+      "images": 100
+    },
+    "average": {
+      "psnr": 23.39047239603971,
+      "ssim": 0.7040742933898039,
+      "images": 219
+    }
+  },
+  "max_abs_diff": 0.00015485286712646484
+}
+wrote D:\intelligence_system\ClassDesign\runs\h_fused_eval.json

@@ -1,0 +1,30 @@
+[
+  {
+    "model": "LSNet-B",
+    "params": 282224,
+    "gpu_ms": 1.001,
+    "cpu_ms": 6.806,
+    "fused": false
+  },
+  {
+    "model": "LSNet-D",
+    "params": 260120,
+    "gpu_ms": 3.927,
+    "cpu_ms": 10.183,
+    "fused": false
+  },
+  {
+    "model": "LSNet-H",
+    "params": 304368,
+    "gpu_ms": 5.151,
+    "cpu_ms": 19.802,
+    "fused": false
+  },
+  {
+    "model": "LSNet-H-fused",
+    "params": 287728,
+    "gpu_ms": 4.508,
+    "cpu_ms": 17.443,
+    "fused": true
+  }
+]

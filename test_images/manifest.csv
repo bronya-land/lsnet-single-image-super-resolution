@@ -1,0 +1,13 @@
+﻿name,dataset,source,hr_width,hr_height,lr_width,lr_height,note
+Set5_0001,Set5,datasets\benchmark\Set5\HR\0001.png,512,512,128,128,婴儿面部，皮肤与针织帽纹理
+Set5_0002,Set5,datasets\benchmark\Set5\HR\0002.png,288,288,72,72,鸟喙与羽毛，细密边缘
+Set5_0003,Set5,datasets\benchmark\Set5\HR\0003.png,256,256,64,64,蝴蝶翅膀，细线纹理
+Set5_0004,Set5,datasets\benchmark\Set5\HR\0004.png,280,280,70,70,儿童面部与卷发
+Set5_0005,Set5,datasets\benchmark\Set5\HR\0005.png,228,344,57,86,女性面部与花纹头巾
+Set14_0001,Set14,datasets\benchmark\Set14\HR\0001.png,500,480,125,120,山魈面部，毛发与高饱和纹理
+Set14_0005,Set14,datasets\benchmark\Set14\HR\0005.png,248,360,62,90,女孩面部与针织衣物纹理
+Set14_0013,Set14,datasets\benchmark\Set14\HR\0013.png,528,656,132,164,文字与图标，检验边缘锐度
+Urban100_0001,Urban100,datasets\benchmark\Urban100\HR\0001.png,1024,644,256,161,建筑立面，规则窗格线条
+Urban100_0002,Urban100,datasets\benchmark\Urban100\HR\0002.png,1024,768,256,192,玻璃屋顶，密集斜线与反光
+Urban100_0005,Urban100,datasets\benchmark\Urban100\HR\0005.png,1024,768,256,192,高层玻璃幕墙，透视线条
+BSD100_0007,BSD100,datasets\benchmark\BSD100\HR\0007.png,480,320,120,80,老虎毛发与草地纹理

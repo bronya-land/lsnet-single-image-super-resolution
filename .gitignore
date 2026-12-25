@@ -1,0 +1,24 @@
+# Local Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large datasets: use datasets/download_datasets.py and tools/make_train_patches.py
+datasets/DIV2K/
+datasets/DIV2K_train_patches/
+datasets/benchmark/
+datasets/_archives/
+
+# Local runtime state: SQLite accounts, sessions, history, generated outputs
+data/
+
+# Paper PDFs and local logs
+papers/*.pdf
+/*.log

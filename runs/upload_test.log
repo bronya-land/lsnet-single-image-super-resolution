@@ -1,0 +1,2 @@
+{"model": "LSNet-D", "filename": "0002.png", "psnr_sr": 29.7225, "ssim_sr": 0.9055, "latency_ms": 88.46}
+history: 1 LSNet-D

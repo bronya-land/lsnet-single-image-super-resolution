@@ -1,0 +1,33 @@
+D:\intelligence_system\ClassDesign\tools\benchmark_latency.py:64: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(ckpt_path, map_location="cpu")
+[
+  {
+    "model": "LSNet-B",
+    "params": 282224,
+    "gpu_ms": 1.001,
+    "cpu_ms": 6.806,
+    "fused": false
+  },
+  {
+    "model": "LSNet-D",
+    "params": 260120,
+    "gpu_ms": 3.927,
+    "cpu_ms": 10.183,
+    "fused": false
+  },
+  {
+    "model": "LSNet-H",
+    "params": 304368,
+    "gpu_ms": 5.151,
+    "cpu_ms": 19.802,
+    "fused": false
+  },
+  {
+    "model": "LSNet-H-fused",
+    "params": 287728,
+    "gpu_ms": 4.508,
+    "cpu_ms": 17.443,
+    "fused": true
+  }
+]
+wrote runs\latency.json
